@@ -1,0 +1,2 @@
+/usr/bin/ar qc liboop_dz1_lib.a CMakeFiles/oop_dz1_lib.dir/src/replace.cpp.o
+/usr/bin/ranlib liboop_dz1_lib.a
