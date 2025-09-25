@@ -1,1 +1,0 @@
-/usr/local/bin/c++  -Werror=maybe-uninitialized CMakeFiles/oop_dz1_exe.dir/main.cpp.o -o oop_dz1_exe  liboop_dz1_lib.a 
